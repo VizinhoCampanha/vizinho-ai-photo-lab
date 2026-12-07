@@ -1,7 +1,17 @@
 {
   "source": "Notion — Worm Graphics / Projetos",
-  "updatedAt": "2026-12-07T04:23:06.543Z",
+  "updatedAt": "2026-12-07T15:54:44.800Z",
   "projects": [
+    {
+      "id": "WORM-0008",
+      "title": "Honda Tornado 250 2008",
+      "brand": "Honda",
+      "model": "Outros",
+      "year": 2008,
+      "style": "",
+      "status": "Criar ARTE",
+      "graphicStatus": "Não enviado"
+    },
     {
       "id": "WORM-0007",
       "title": "Yamaha WR 450 2007",
